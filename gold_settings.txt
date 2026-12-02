@@ -1,11 +1,14 @@
+# ===== CHUNG CHO TAT CA =====
 ENABLED=1
 MAX_RISK_PCT=3
 DAILY_LOSS_PCT=10
 MAX_CONSEC_LOSS=2
 EXH_ENABLE=1
 PAUSE_UNTIL=
-MIN_VERSION=1.3
+MIN_VERSION=1.4
 MESSAGE=
-ALLOW=
-EXPIRE=
 REPORT=1
+
+# ===== DANH SACH KHACH (moi khach 1 dong) =====
+# Mau: KHACH=MA6KYTU | BOT=RIDER,V93 | RISK=3 | HET_HAN=2027.06.30
+# Them dong khach that ben duoi (bo dau # o dau dong)
