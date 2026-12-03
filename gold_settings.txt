@@ -10,5 +10,5 @@ MESSAGE=
 REPORT=1
 
 # ===== DANH SACH KHACH (moi khach 1 dong) =====
-# Mau: KHACH=MA6KYTU | BOT=RIDER,V93 | RISK=3 | HET_HAN=2027.06.30
+# Mau: KHACH=003-XXXXX | BOT=RIDER,V93 | RISK= | HET_HAN=2027.01.02
 # Them dong khach that ben duoi (bo dau # o dau dong)
